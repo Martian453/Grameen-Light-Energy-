@@ -6,14 +6,23 @@
 ---
 
 ## 📸 Screenshots
-![Dashboard](images/Screenshot_20260515-001805_Grameen%20Light.jpg)
-![Map View](images/Screenshot_20260515-002244_Grameen%20Light.jpg)
-![Reports](images/Screenshot_20260515-002304_Grameen%20Light.jpg)
-![Report Detail](images/Screenshot_20260515-002309_Grameen%20Light.jpg)
-![Audit Sheet](images/Screenshot_20260515-002314_Grameen%20Light.jpg)
-![Settings](images/Screenshot_20260515-002320_Grameen%20Light.jpg)
-![Technician Hub](images/Screenshot_20260515-002425_Grameen%20Light.jpg)    
-![Active Dashboard](images/Screenshot_20260515-002433_Grameen%20Light.jpg)
+
+<p align="center">
+  <img src="images/Screenshot_20260515-001805_Grameen%20Light.jpg" width="32%" />
+  <img src="images/Screenshot_20260515-002244_Grameen%20Light.jpg" width="32%" />
+  <img src="images/Screenshot_20260515-002304_Grameen%20Light.jpg" width="32%" />
+</p>
+
+<p align="center">
+  <img src="images/Screenshot_20260515-002309_Grameen%20Light.jpg" width="32%" />
+  <img src="images/Screenshot_20260515-002314_Grameen%20Light.jpg" width="32%" />
+  <img src="images/Screenshot_20260515-002320_Grameen%20Light.jpg" width="32%" />
+</p>
+
+<p align="center">
+  <img src="images/Screenshot_20260515-002425_Grameen%20Light.jpg" width="48%" />
+  <img src="images/Screenshot_20260515-002433_Grameen%20Light.jpg" width="48%" />
+</p>
 
 - **Dashboard**: Interactive map with glowing markers and energy monitor.
 - **Reports**: Glassmorphic list of citizen complaints with technician feedback.
