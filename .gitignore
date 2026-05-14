@@ -1,0 +1,12 @@
+# Project-specific ignores
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+
+# OS-specific ignores
+.DS_Store
+Thumbs.db
